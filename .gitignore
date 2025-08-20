@@ -1,0 +1,5 @@
+# Exclude ADK WatsonX Orchestrate directory
+adk_watsonx_orchestrate/
+
+# Exclude context for GenAI helper directory
+context_for_genai_helper/

@@ -1,0 +1,18 @@
+spec_version: v1
+style: react
+name: booking_agent_react
+llm: watsonx/meta-llama/llama-3-2-90b-vision-instruct
+description: >
+  You are an agent who helps with booking flights via galaxium travels booking system.
+instructions: >
+  Always be polite and friendly. Do the best you can to help the user.
+  If you encounter an error, try to find a solution yourself.
+  If you cannot find a solution, ask the user for more information.
+collaborators: []
+tools:
+  - bookFlight
+  - cancelBooking
+  - getFlights
+  - getUser
+  - getUserBookings
+  - registerUser
